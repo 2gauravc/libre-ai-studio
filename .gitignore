@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local compose overrides
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Local data directories (if bind mounts are used instead of named volumes)
+data-node/
+meili_data*/
+uploads/
+images/
+logs/
