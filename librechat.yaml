@@ -8,10 +8,34 @@ cache: true
 
 interface:
   customWelcome: "Welcome to LibreChat AI studio"
+  # Who may use / create agents (shown as "Agent Builder" in the side panel).
+  agents:
+    use: true
+    create: true
+    share: false
+    public: false
 
-# Add custom OpenAI-compatible endpoints (Ollama, OpenRouter, Groq, ...) here. Example:
+endpoints:
+  agents:
+    disableBuilder: false
+    # Features agents can use. `skills` turns on the Skills section in the side panel.
+    capabilities:
+      - deferred_tools
+      - execute_code
+      - file_search
+      - web_search
+      - artifacts
+      - subagents
+      - actions
+      - context
+      - skills
+      - memory
+      - ask_user_question
+      - tools
+      - ocr
+
+# Add custom OpenAI-compatible endpoints (Ollama, OpenRouter, Groq, ...) under `endpoints:`. Example:
 #
-# endpoints:
 #   custom:
 #     - name: "Ollama"
 #       apiKey: "ollama"
